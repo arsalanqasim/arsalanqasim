@@ -2,7 +2,7 @@
 
 **AI/ML Engineer · Generative AI, LLM Evaluation & ML Systems · Islamabad, Pakistan**
 
-[LinkedIn](https://linkedin.com/in/arsalan-qasim-416a7b258) · [Email](mailto:arsalanqasim400@gmail.com) · [GlycoTwin Live Showcase](https://arsalanqasim.github.io/glycotwin-eval/)
+[Portfolio](https://portfolio-arsalanqasims-projects.vercel.app) · [LinkedIn](https://linkedin.com/in/arsalan-qasim-416a7b258) · [Email](mailto:arsalanqasim400@gmail.com) · [GlycoTwin Live Showcase](https://arsalanqasim.github.io/glycotwin-eval/)
 
 I build machine learning models, LLM evaluation harnesses, and backend systems that stay reliable outside notebooks. My background combines paid e-commerce automation delivery with rigorous offline benchmarking across forecasting, retrieval, and classification.
 
@@ -47,6 +47,7 @@ Open to **AI/ML Engineer**, **Applied AI**, **LLM Evaluation**, and **AI Automat
 
 ## Links
 
+- **Portfolio:** [portfolio-arsalanqasims-projects.vercel.app](https://portfolio-arsalanqasims-projects.vercel.app)
 - **GitHub:** [github.com/arsalanqasim](https://github.com/arsalanqasim)
 - **LinkedIn:** [linkedin.com/in/arsalan-qasim-416a7b258](https://linkedin.com/in/arsalan-qasim-416a7b258)
 - **Email:** [arsalanqasim400@gmail.com](mailto:arsalanqasim400@gmail.com)
